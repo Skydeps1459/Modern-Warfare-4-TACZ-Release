@@ -2,125 +2,82 @@
 
 [简体中文](README.md) | **English**
 
-[![Website](https://img.shields.io/badge/website-repository--linked-c7f36b)](https://github.com/Skydeps1459/Modern-Warfare-4-TACZ-Release/tree/main/web)
-[![Code: MIT](https://img.shields.io/badge/code-MIT-c7f36b)](./LICENSE)
-[![Gun pack: GPL--3.0 & CC BY--NC--ND 4.0](https://img.shields.io/badge/gun%20pack-GPL--3.0%20%26%20CC%20BY--NC--ND%204.0-orange)](./GUNPACK-LICENSE.md)
+[![Website](https://img.shields.io/badge/Website-GitHub%20Pages-c7f36b)](https://skydeps1459.github.io/Modern-Warfare-4-TACZ-Release/en/)
+[![Release](https://img.shields.io/badge/Release-1.17.1--Release-3b82f6)](https://github.com/Skydeps1459/Modern-Warfare-4-TACZ-Release/releases/latest)
+[![Code: MIT](https://img.shields.io/badge/Code-MIT-c7f36b)](./LICENSE)
+[![Gun pack: GPL--3.0 & CC BY--NC--ND 4.0](https://img.shields.io/badge/Gun%20Pack-GPL--3.0%20%26%20CC%20BY--NC--ND%204.0-orange)](./GUNPACK-LICENSE.md)
 
-Modern Warfare 4 is a TACZ gun pack for Minecraft Forge 1.20.1 and NeoForge
-1.21.1 with the namespace `mw4`. The current release is **1.15.6-Hotfix**,
-containing 19 guns, ammunition, attachments, reload state machines, and a
-repository-linked website.
+**Modern Warfare 4** is a TACZ (Timeless and Classics Zero) gun pack for **Minecraft Forge 1.20.1** and **NeoForge 1.21.1** under the `mw4` namespace. The current release is **1.17.1-Release**, featuring **20 weapons**, ammunition, tactical attachments, perk modules (such as Sleight of Hand), and custom state machines.
 
-Website: <https://skydeps1459.github.io/Modern-Warfare-4-TACZ-Release/>
+- **Website & Changelog**: <https://skydeps1459.github.io/Modern-Warfare-4-TACZ-Release/en/>
+- **Encrypted Releases**: [GitHub Releases](https://github.com/Skydeps1459/Modern-Warfare-4-TACZ-Release/releases)
 
-Download buttons use a daily speed-test result, select the fastest stable
-mirror, and keep the original GitHub Release URL as a fallback.
+> **Distribution Notice**: This public repository (`Modern-Warfare-4-TACZ-Release`) hosts only the website, release notes, documentation, and **Arcana-encrypted gun-pack bundles**. Source `assets/` and `data/` directories are private and are never published here. The Lite pack is frozen.
 
-> The Lite pack is frozen. This repository only maintains the main
-> `Modern Warfare 4` package. Website, API, and GitHub workflow files are
-> excluded from the TACZ gun-pack zip.
+---
 
-## Release policy
-
-- Bug fixes are accumulated and verified locally. A hotfix release is created
-  only after at least **six independent verified bug fixes**.
-- Every hotfix Release page must list the bug fixes actually included in the
-  attached package using [`release-notes/RELEASE_NOTES_TEMPLATE.md`](./release-notes/RELEASE_NOTES_TEMPLATE.md).
-- New guns are not uploaded or released unless explicitly requested.
-- Only the main pack participates in releases; the Lite pack remains frozen.
-
-See [`RELEASE_POLICY.md`](./RELEASE_POLICY.md) for the complete policy.
-
-## Weapons
+## Weapons (20)
 
 | Category | Weapons |
 | --- | --- |
-| Assault rifles | AK-47, AK-74M, FN FAL, HK416D, HK437, M15 MOD 0, M16A1, SCAR-H, MCX SPEAR LT, URGI |
-| Marksman rifles | HK G28 |
-| Sniper rifles | AWP, MRAD, M700 |
-| Light machine gun | RPK |
-| Battle rifle | HK G3 |
+| Assault & Battle Rifles | M16A1, AK-47, AK-74M, AN-94, HK416D, HK433 (WIP: Missing SFX), M15 MOD 0, URGI, MCX Spear LT, SCAR-H, FN FAL, HK G3 |
+| Submachine Gun | ISO45-Extinction |
+| Marksman Rifle | HK G28 |
+| Sniper Rifles | Accuracy International AWP, MRAD, M700 |
+| Light Machine Gun | RPK |
 | Pistols | Desert Eagle, HK MK23 |
 
-The pack also includes 5.45×39mm, 5.56×45mm, 7.62×39mm, .308 Winchester,
-.338 Lapua Magnum, .50 AE, and .45 ACP ammunition, M700 optics, and a drum
-magazine.
+Also includes `5.45×39mm`, `5.56×45mm`, `7.62×39mm`, `.308 Winchester`, `.338 Lapua Magnum`, `.50 AE`, and `.45 ACP` ammunition, optics, drum magazines, tactical stocks, and the Sleight of Hand module.
 
-## Installation
+---
 
-1. Download `Modern Warfare 4-<version>.zip` from
-   [Releases](https://github.com/Skydeps1459/Modern-Warfare-4-TACZ-Release/releases).
-2. Place the zip in the instance's `.minecraft/tacz/` directory. Do not extract it.
-3. Start the game or run `/tacz reload`. Fully close the game before replacing
-   a loaded pack.
+## Installation & Requirements
 
-The semantic baseline is the Forge 1.20.1 release of TACZ `1.1.8`.
+### Dependencies
+- **TACZ (Timeless and Classics Zero)**: `1.1.4+` (baseline: Forge 1.20.1 `1.1.8`)
+- **tacz-mesh-loader**: Required for `poly_mesh` gun and spent-shell models
 
-## Repository website
+### Steps
+1. Download `Modern Warfare 4-<version>.zip` (containing the encrypted `recursion/taczpack.dat` bundle) from the [Website](https://skydeps1459.github.io/Modern-Warfare-4-TACZ-Release/en/) or [Releases](https://github.com/Skydeps1459/Modern-Warfare-4-TACZ-Release/releases).
+2. Place the zip file directly into `.minecraft/tacz/`. **Do not extract it.**
+3. Launch the game or run `/tacz reload`. Always close Minecraft completely before replacing an already loaded pack.
 
-The `web/` directory contains a dependency-free Node.js backend and a static
-GitHub Pages build. It provides:
+> See [`docs/troubleshooting.md`](./docs/troubleshooting.md) if you encounter animation or model loading issues.
 
-- Gun-pack metadata, icons, release history, and download links.
-- Recent gun-pack Releases on the home page and a complete pack changelog.
-- A separate website-update history and third-level detail pages for each
-  website update.
-- Five-minute data refreshes and scheduled GitHub Pages rebuilds.
-- Automatically selected stable accelerator downloads with direct GitHub links.
-- China Mobile Cloud and Quark Cloud domestic mirrors with sharing passwords; the Lanzou mirror is closed and shows a notice only.
-- Health checks, automated tests, and a Dockerfile.
+---
 
-### Domestic mirror admin
+## Website & Mirrors
 
-The Node.js backend exposes mirror editors (Lanzou / China Mobile Cloud / Quark) at `/admin/`. It uses GitHub
-OAuth and accepts only the repository owner's immutable GitHub user ID
-`317516594`. Saves are committed to `web/domestic-mirror.json` using the
-owner's own `public_repo` permission; no repository write secret is exposed to
-the browser. See [`web/admin/README.md`](./web/admin/README.md).
+The [`web/`](./web) directory powers the bilingual website and GitHub Pages static build:
 
-Start it from the repository root:
+- **Auto-Selected Download Mirror**: Daily speed tests pick the fastest stable GitHub proxy while keeping the direct GitHub Release link as fallback.
+- **Domestic Mirrors**: Displays China Mobile Cloud and Quark Cloud links with current share codes (Lanzou mirror is closed with a notice page).
+- **Release Feed & Changelogs**: Syncs GitHub Releases automatically, with separate tracking for website updates in `web/website-updates.json`.
+- **Release Policy**: See [`RELEASE_POLICY.md`](./RELEASE_POLICY.md).
 
-```powershell
-node web/server.mjs
-```
+---
 
-Open `http://localhost:3000`. See [`web/README.md`](./web/README.md) for
-deployment and configuration details.
-
-Environment variables:
-
-- `PORT`: HTTP port, defaults to `3000`.
-- `GITHUB_OWNER` / `GITHUB_REPO`: override the repository in `web/config.json`.
-- `GITHUB_TOKEN`: optional higher GitHub API rate limit.
-
-## Repository layout
+## Repository Layout & Local Checks
 
 ```text
-assets/mw4/                Models, animations, textures, sounds, displays, and language files
-data/mw4/                  Gun data, indexes, recipes, tags, and Lua scripts
-web/                       Repository website and Node.js backend
-.github/workflows/         Website CI and GitHub Pages deployment
+web/                       Website assets, Node.js server, static snapshot, and tests
+release-notes/             Release notes and templates
+docs/                      Troubleshooting and reference docs
+.github/workflows/         GitHub Pages deployment, mirror probing, and issue workflows
 ```
 
-## Development checks
+Run tests and start the local server (Node.js 22+):
 
 ```powershell
 node --test web/test/server.test.mjs
-python tools\repack_main.py
+node web/server.mjs
 ```
 
-`tools\repack_main.py` excludes `web/`, `.github/`, `.git/`, `node_modules/`,
-and all `.bak*` files from the TACZ zip.
+Open `http://localhost:3000`. See [`web/README.md`](./web/README.md) and [`web/admin/README.md`](./web/admin/README.md) for configuration details.
+
+---
 
 ## License
 
-- Gun-pack models, animations, textures, sounds, and content under
-  `assets/mw4/` and `data/mw4/` follow the TACZ project's **GPL-3.0** license
-  together with **CC BY-NC-ND 4.0** (Attribution-NonCommercial-NoDerivatives
-  4.0 International). See [`GUNPACK-LICENSE.md`](./GUNPACK-LICENSE.md) and
-  [`GUNPACK-LICENSE.txt`](./GUNPACK-LICENSE.txt).
-- Website source, build scripts, and documentation use the
-  [MIT License](./LICENSE).
-- Third-party game names and original source assets remain the property of
-  their respective owners.
-
+- **Gun-Pack Content** (models, animations, textures, sounds, data, and encrypted bundles): Follows TACZ's **GPL-3.0** license together with **CC BY-NC-ND 4.0**. See [`GUNPACK-LICENSE.md`](./GUNPACK-LICENSE.md) and [`GUNPACK-LICENSE.txt`](./GUNPACK-LICENSE.txt).
+- **Website Code & Documentation** (`web/`, `docs/`, `release-notes/`): Licensed under **MIT**. See [`LICENSE`](./LICENSE).

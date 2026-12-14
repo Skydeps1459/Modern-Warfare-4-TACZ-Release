@@ -2,127 +2,82 @@
 
 **简体中文** | [English](README.en.md)
 
-[![Website](https://img.shields.io/badge/website-repository--linked-c7f36b)](https://github.com/Skydeps1459/Modern-Warfare-4-TACZ-Release/tree/main/web)
-[![Code: MIT](https://img.shields.io/badge/code-MIT-c7f36b)](./LICENSE)
-[![Gun pack: GPL--3.0 & CC BY--NC--ND 4.0](https://img.shields.io/badge/gun%20pack-GPL--3.0%20%26%20CC%20BY--NC--ND%204.0-orange)](./GUNPACK-LICENSE.md)
+[![Website](https://img.shields.io/badge/Website-GitHub%20Pages-c7f36b)](https://skydeps1459.github.io/Modern-Warfare-4-TACZ-Release/)
+[![Release](https://img.shields.io/badge/Release-1.17.1--Release-3b82f6)](https://github.com/Skydeps1459/Modern-Warfare-4-TACZ-Release/releases/latest)
+[![Code: MIT](https://img.shields.io/badge/Code-MIT-c7f36b)](./LICENSE)
+[![Gun pack: GPL--3.0 & CC BY--NC--ND 4.0](https://img.shields.io/badge/Gun%20Pack-GPL--3.0%20%26%20CC%20BY--NC--ND%204.0-orange)](./GUNPACK-LICENSE.md)
 
-Modern Warfare 4 是面向 Minecraft Forge 1.20.1 与 NeoForge 1.21.1 的 TACZ
-枪包，命名空间为 `mw4`。当前版本为 **1.15.6-Hotfix**，包含 19 把枪、弹药、
-配件、换弹状态机和仓库联动网页。
+**Modern Warfare 4** 是面向 **Minecraft Forge 1.20.1** 与 **NeoForge 1.21.1** 的 TACZ（Timeless and Classics Zero）枪包，命名空间为 `mw4`。当前最新版本为 **1.17.1-Release**，包含 **20 把枪械**、配套弹药、战术配件、特长模块（如「巧快手」）与专属换弹/检视状态机。
 
-在线网页：<https://skydeps1459.github.io/Modern-Warfare-4-TACZ-Release/>
+- **官网与更新日志**：<https://skydeps1459.github.io/Modern-Warfare-4-TACZ-Release/>
+- **官方加密包下载**：[GitHub Releases](https://github.com/Skydeps1459/Modern-Warfare-4-TACZ-Release/releases)
 
-下载按钮使用每日自动测速结果：每天一次测试候选节点，选择当前最快且稳定的
-加速线路并更新全站主下载地址。GitHub Release 原链保留为备用。
+> **分发说明**：本公开仓库（`Modern-Warfare-4-TACZ-Release`）仅用于托管官网、更新日志、文档与 **Arcana 加密后的枪包正式发布包**，不包含且不再提供 `assets/`、`data/` 等枪包源文件。Lite 包已冻结，仅维护主包 `Modern Warfare 4`。
 
-> Lite 包已冻结，本仓库只维护主包 `Modern Warfare 4`。仓库中的网页、API 和
-> GitHub 工作流不会被打进 TACZ 枪包 zip。
+---
 
-## 发布规则
+## 枪械一览（20 把）
 
-- Bug 修复先在本地累计；满 **6 个独立且已验证的 bug 修复**后，才发布末位 +1
-  的 hotfix 版本。
-- 每个 hotfix 的 GitHub Release 页面必须同步列出本次实际包含的 bug 修复项，
-  统一使用 [`release-notes/RELEASE_NOTES_TEMPLATE.md`](./release-notes/RELEASE_NOTES_TEMPLATE.md)。
-- 新增枪械默认不推送 GitHub、不更新 Pages、不发布 Release；只有用户明确要求
-  上传或发布时才执行。
-- 发布只针对主包，Lite 保持冻结。
-
-完整规则见 [`RELEASE_POLICY.md`](./RELEASE_POLICY.md)。
-
-## 枪械
-
-| 类型 | 枪械 |
+| 类别 | 枪械 |
 | --- | --- |
-| 突击步枪 | AK-47、AK-74M、FN FAL、HK416D、HK437、M15 MOD 0、M16A1、SCAR-H、MCX SPEAR LT、URGI |
+| 突击步枪 / 战斗步枪 | M16A1、AK-47、AK-74M、AN-94、HK416D、HK433（半成品缺音效）、M15 MOD 0、URGI、MCX SPEAR LT、SCAR-H、FN FAL、HK G3 |
+| 冲锋枪 | ISO45-明日灭绝 |
 | 精确射手步枪 | HK G28 |
 | 狙击步枪 | AWP、MRAD、M700 |
 | 轻机枪 | RPK |
-| 战斗步枪 | HK G3 |
 | 手枪 | 沙漠之鹰、HK MK23 |
 
-枪包还包含 5.45×39mm、5.56×45mm、7.62×39mm、.308 Winchester、.338 Lapua
-Magnum、.50 AE 和 .45 ACP 等弹药，以及 M700 瞄具和弹鼓配件。
+同时包含 `5.45×39mm`、`5.56×45mm`、`7.62×39mm`、`.308 Winchester`、`.338 Lapua Magnum`、`.50 AE`、`.45 ACP` 等弹药，以及倍镜、扩容弹鼓、战术枪托与「巧快手」等模块配件。
 
-## 安装
+---
 
-1. 从 [Releases](https://github.com/Skydeps1459/Modern-Warfare-4-TACZ-Release/releases)
-   下载 `Modern Warfare 4-<version>.zip`。
-2. 把 zip 原样放进实例的 `.minecraft/tacz/` 目录，不要解压。
-3. 启动游戏，或执行 `/tacz reload`。更新已加载的枪包时先完全退出游戏。
+## 安装与依赖
 
-枪包以正式版 Forge 1.20.1 TACZ `1.1.8` 为语义基线。
+### 前置模组
+- **TACZ（Timeless and Classics Zero）**：`1.1.4+`（语义基线为 Forge 1.20.1 `1.1.8`）
+- **tacz-mesh-loader**：用于加载 `poly_mesh` 高精度枪械与抛壳模型（**必需**）
 
-## 仓库联动网页
+### 安装步骤
+1. 前往 [官网](https://skydeps1459.github.io/Modern-Warfare-4-TACZ-Release/) 或 [Releases](https://github.com/Skydeps1459/Modern-Warfare-4-TACZ-Release/releases) 下载 `Modern Warfare 4-<version>.zip`（内置加密包体 `recursion/taczpack.dat`）。
+2. 将压缩包**原样**放入游戏实例的 `.minecraft/tacz/` 目录中，**不要解压**。
+3. 启动游戏或执行 `/tacz reload`。若需覆盖更新已加载的枪包，请先**完全退出游戏**再替换。
 
-`web/` 内是一个零运行时依赖的 Node.js 后端，并会自动发布 GitHub Pages
-静态版本：
+> 如遇动画或模型加载异常，可参考 [`docs/troubleshooting.md`](./docs/troubleshooting.md) 进行排查。
 
-- 直接读取仓库内的 `gunpack_info.json`、枪械索引、语言文件和槽位图标。
-- 通过 GitHub API 同步仓库状态、Stars、最近发布日期和 Release 下载资源。
-- 首页展示最近 3 次枪包 Release；独立枪包日志同步完整版本内容与 bug 修复记录。
-- 网页自身功能更新写入 `web/website-updates.json`，在独立“网页更新”页展示，
-  并在主页底部展示最近 3 条；不进入枪包日志，也不提供网站文件下载。
-- 网页打开时每 5 分钟自动刷新数据，GitHub Pages 每 5 分钟重建静态快照。
-- 提供枪包清单 API、图标 API 和最新版本下载跳转。
-- 主下载按钮使用每日自动筛选并提交到仓库的最快稳定节点，GitHub 原链保留为备用。
-- 国内用户可通过移动云盘、夸克网盘分流下载，网页会显示当前分享密码；蓝奏云分流已关闭，仅保留公告。
-- 包含响应式中文展示页、健康检查、自动化测试和 Dockerfile。
+---
 
-下载后如果提示动画文件损坏或出现 GeckoLib 报错，先按
-[`docs/troubleshooting.md`](./docs/troubleshooting.md) 用
-`python tools/verify_gunpack_zip.py <枪包.zip>` 核对文件完整性
+## 下载线路与官网
 
-从仓库根目录启动：
+官网前端与静态 API 由 [`web/`](./web) 驱动，并通过 GitHub Actions 自动构建部署至 GitHub Pages：
 
-```powershell
-node web/server.mjs
-```
+- **智能加速主下载**：每日自动测速筛选当前最稳定的 GitHub 加速节点，同时保留 GitHub Release 直链作为备用。
+- **国内网盘分流**：提供中国移动云盘、夸克网盘分流入口与实时提取码展示（蓝奏云分流已下线并保留公告）。
+- **版本与更新日志**：首页展示最近 3 个枪包正式版本，独立日志页同步完整历史更新说明与校验信息；网页自身更新记录在 `web/website-updates.json`。
+- **发布策略**：完整版本与 Hotfix 规范见 [`RELEASE_POLICY.md`](./RELEASE_POLICY.md)。
 
-打开 `http://localhost:3000`。更多配置与部署方法见
-[`web/README.md`](./web/README.md)。
+---
 
-可用环境变量：
-
-- `PORT`：HTTP 端口，默认 `3000`
-- `GITHUB_OWNER` / `GITHUB_REPO`：覆盖 `web/config.json` 中的仓库坐标
-- `GITHUB_TOKEN`：可选，提高 GitHub API 匿名调用限额
-
-### 分流后台
-
-Node.js 后端提供 `/admin/` 分流管理页（蓝奏云、移动云盘、夸克网盘），使用 GitHub OAuth 登录。
-后台只接受仓库所有者不可变的 GitHub 用户 ID `317516594`，不接受其他账号。
-保存时使用登录用户自己的 `public_repo` 权限提交 `web/domestic-mirror.json`，
-浏览器不会接触仓库写密钥。OAuth 配置与部署方法见
-[`web/admin/README.md`](./web/admin/README.md)。
-
-## 目录
+## 仓库结构与本地校验
 
 ```text
-assets/mw4/                模型、动画、贴图、音效、显示与语言文件
-data/mw4/                  枪械数据、索引、配方、标签与 Lua 脚本
-web/                       仓库联动网页与 Node.js 后端
-.github/workflows/         网页后端 CI
+web/                       官网静态资源、Node.js 后端、枪械展示快照与测试
+release-notes/             各版本发布说明与模板
+docs/                      故障排查等辅助文档
+.github/workflows/         GitHub Pages 构建、镜像测速与 Issue 限制工作流
 ```
 
-## 开发校验
+本地启动官网与运行测试（需 Node.js 22+）：
 
 ```powershell
 node --test web/test/server.test.mjs
-python tools\repack_main.py
+node web/server.mjs
 ```
 
-`tools\repack_main.py` 会自动排除 `web/`、`.github/`、`.git/`、
-`node_modules/` 和所有 `.bak*` 文件，确保网页源码不会混入 TACZ zip。
+启动后访问 `http://localhost:3000`。更多环境变量与管理后台说明见 [`web/README.md`](./web/README.md) 与 [`web/admin/README.md`](./web/admin/README.md)。
 
-## License
+---
 
-授权按内容类型区分：
+## 开源与授权协议
 
-- 枪包模型、动画、贴图、音效及 `assets/mw4/`、`data/mw4/` 下的枪包内容遵循
-  TACZ 官方 **GPL-3.0** 协议，并附加 **CC BY-NC-ND 4.0**（署名-非商业性使用-禁止演绎 4.0 国际）协议，见
-  [`GUNPACK-LICENSE.md`](./GUNPACK-LICENSE.md) 与
-  [`GUNPACK-LICENSE.txt`](./GUNPACK-LICENSE.txt)。
-- 网站源码、构建脚本和文档使用 [MIT License](./LICENSE)。
-- 第三方游戏名称、原始模型、贴图和音效的权利仍归各自权利人所有。
-
+- **枪包内容**（模型、动画、贴图、音效、数据与加密包体）：遵循 TACZ 项目的 **GPL-3.0** 与 **CC BY-NC-ND 4.0**（署名-非商业性使用-禁止演绎 4.0 国际许可协议），详见 [`GUNPACK-LICENSE.md`](./GUNPACK-LICENSE.md) 与 [`GUNPACK-LICENSE.txt`](./GUNPACK-LICENSE.txt)。
+- **网站代码与文档**（`web/`、`docs/`、`release-notes/`）：采用 **MIT** 协议授权，详见 [`LICENSE`](./LICENSE)。
