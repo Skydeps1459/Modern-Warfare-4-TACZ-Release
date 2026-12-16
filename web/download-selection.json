@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-15T14:38:45.035Z",
+  "generatedAt": "2026-12-16T08:54:56.393Z",
   "directUrl": "https://github.com/Skydeps1459/Modern-Warfare-4-TACZ-Release/releases/download/v1.15.6-Hotfix/Modern.Warfare.4-1.15.6-Hotfix.zip",
   "selected": {
-    "id": "gh-proxy",
-    "name": "gh-proxy.com",
-    "prefix": "https://gh-proxy.com/",
+    "id": "github-tbap",
+    "name": "github.tbap.top",
+    "prefix": "https://github.tbap.top/",
     "ok": true,
     "status": 206,
-    "latencyMs": 306,
-    "bytes": 1259
+    "latencyMs": 606,
+    "bytes": 41
   },
   "fallback": {
-    "id": "ghproxy-icu",
-    "name": "ghproxy.icu",
-    "prefix": "https://ghproxy.icu/",
+    "id": "github-ednovas",
+    "name": "github.ednovas.xyz",
+    "prefix": "https://github.ednovas.xyz/",
     "ok": true,
     "status": 206,
-    "latencyMs": 366,
+    "latencyMs": 1321,
     "bytes": 1369
   },
-  "acceleratedUrl": "https://gh-proxy.com/https://github.com/Skydeps1459/Modern-Warfare-4-TACZ-Release/releases/download/v1.15.6-Hotfix/Modern.Warfare.4-1.15.6-Hotfix.zip",
+  "acceleratedUrl": "https://github.tbap.top/https://github.com/Skydeps1459/Modern-Warfare-4-TACZ-Release/releases/download/v1.15.6-Hotfix/Modern.Warfare.4-1.15.6-Hotfix.zip",
   "excludedHosts": [
     "gh.my-website.ccwu.cc"
   ],
@@ -30,8 +30,8 @@
       "prefix": "https://github.chenc.dev/",
       "ok": true,
       "status": 206,
-      "latencyMs": 2477,
-      "bytes": 360
+      "latencyMs": 4714,
+      "bytes": 359
     },
     {
       "id": "github-tbap",
@@ -39,8 +39,8 @@
       "prefix": "https://github.tbap.top/",
       "ok": true,
       "status": 206,
-      "latencyMs": 621,
-      "bytes": 37
+      "latencyMs": 606,
+      "bytes": 41
     },
     {
       "id": "gh-proxy",
@@ -48,8 +48,8 @@
       "prefix": "https://gh-proxy.com/",
       "ok": true,
       "status": 206,
-      "latencyMs": 306,
-      "bytes": 1259
+      "latencyMs": 6083,
+      "bytes": 1257
     },
     {
       "id": "gh-monlor",
@@ -57,15 +57,15 @@
       "prefix": "https://gh.monlor.com/",
       "ok": true,
       "status": 206,
-      "latencyMs": 436,
-      "bytes": 1323
+      "latencyMs": 5059,
+      "bytes": 1332
     },
     {
       "id": "gh-chjina",
       "name": "gh.chjina.com",
       "prefix": "https://gh.chjina.com/",
       "ok": false,
-      "latencyMs": 244,
+      "latencyMs": 289,
       "error": "HTTP 403"
     },
     {
@@ -74,16 +74,17 @@
       "prefix": "https://ghproxy.icu/",
       "ok": true,
       "status": 206,
-      "latencyMs": 366,
-      "bytes": 1369
+      "latencyMs": 6121,
+      "bytes": 40
     },
     {
       "id": "github-ednovas",
       "name": "github.ednovas.xyz",
       "prefix": "https://github.ednovas.xyz/",
-      "ok": false,
-      "latencyMs": 525,
-      "error": "HTTP 502"
+      "ok": true,
+      "status": 206,
+      "latencyMs": 1321,
+      "bytes": 1369
     },
     {
       "id": "gh-sixyin",
@@ -91,8 +92,8 @@
       "prefix": "https://gh.sixyin.com/",
       "ok": true,
       "status": 206,
-      "latencyMs": 1175,
-      "bytes": 135
+      "latencyMs": 1478,
+      "bytes": 134
     }
   ]
 }
