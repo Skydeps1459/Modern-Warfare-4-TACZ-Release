@@ -4,14 +4,8 @@ on:
   push:
     branches: [main]
     paths:
-      - "web/**"
-      - "assets/mw4/gunpack_info.json"
-      - "assets/mw4/lang/**"
-      - "assets/mw4/textures/gun/slot/**"
-      - "data/mw4/index/guns/**"
+      - "web/notice.html"
       - ".github/workflows/pages.yml"
-  schedule:
-    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -28,15 +22,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-      - name: Test website
-        run: node --test web/test/server.test.mjs
-      - name: Build Pages content
-        run: node web/scripts/build-static.mjs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Prepare notice site
+        run: |
+          mkdir -p web/dist
+          cp web/notice.html web/dist/index.html
+          cp web/notice.html web/dist/404.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -52,4 +42,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-
