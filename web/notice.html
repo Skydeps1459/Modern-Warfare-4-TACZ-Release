@@ -26,7 +26,7 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
     }
     main {
-      width: min(640px, 100%);
+      width: min(680px, 100%);
       padding: 36px 32px;
       background: var(--panel);
       border: 1px solid var(--border);
@@ -50,12 +50,25 @@
       font-size: 22px;
       line-height: 1.4;
     }
+    h2 {
+      margin: 24px 0 10px;
+      font-size: 16px;
+      color: var(--accent);
+    }
     p {
       margin: 0 0 14px;
-      font-size: 16px;
+      font-size: 15px;
       line-height: 1.75;
       color: var(--text);
     }
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.75;
+    }
+    li strong { color: var(--text); }
     p.thanks {
       margin-top: 20px;
       margin-bottom: 0;
@@ -78,6 +91,11 @@
       font-size: 18px;
       font-weight: 700;
       color: var(--accent);
+    }
+    .license-box {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
     }
     button {
       cursor: pointer;
@@ -105,6 +123,13 @@
       <span>官方更新通知 Q 群：<span class="qq-num">956711464</span></span>
       <button type="button" onclick="navigator.clipboard?.writeText('956711464').then(()=>{this.textContent='已复制'})">复制群号</button>
     </div>
+    <section class="license-box">
+      <h2>授权与协议说明</h2>
+      <ul>
+        <li><strong>枪包资产内容（GPL-3.0 &amp; CC BY-NC-ND 4.0）</strong>：枪包内的模型、动画、贴图、音效、数据及加密包体，遵循 TACZ 项目的 GPL-3.0 协议与知识共享「署名-非商业性使用-禁止演绎 4.0 国际（CC BY-NC-ND 4.0）」许可协议。<strong>严禁任何未经授权的商业用途、二次修改分发、拆包提取或盗用资产。</strong></li>
+        <li><strong>网站与文档代码（MIT）</strong>：本公告页及配套文档采用 MIT 协议授权。</li>
+      </ul>
+    </section>
     <p class="thanks">感谢您对使命召唤：现代战争4附属包的支持！</p>
   </main>
 </body>
